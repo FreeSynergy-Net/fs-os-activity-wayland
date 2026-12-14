@@ -1,0 +1,12 @@
+# Checklist: fs-os-activity-wayland
+
+Idea: one adapter per operating system behind the shared activity source interface; this one covers Linux with Wayland.
+
+These are the open items for this repo.
+
+- [ ] RB-2: adapter over the Wayland `ext-idle-notify-v1` protocol (check for an existing client crate first) plus the freedesktop ScreenSaver / portal inhibit state for "presenting"; implements the activity source interface of fs-kernel-interfaces (RB-1) and runs its conformance kit; the answer carries only active / idle since / presenting flags.
+- [ ] Windows job: this package is Linux-only. Keep the Windows job green by making the crate compile on Windows too (platform-specific code behind `cfg(target_os = "linux")`, an unavailable-source answer elsewhere), not by leaving the package out of the Windows check: only the user may decide to leave a package out, with the reason written next to the setting.
+- [ ] RB-0: survey of the idle crates and signals (compositors that lack the protocol answer "unavailable", never a guess).
+- [ ] Remove the placeholder `scaffold.toml` in the same commit that adds the first `Cargo.toml`.
+
+Prepared with the help of an AI assistant (Claude).
