@@ -11,3 +11,7 @@ These are the open items for this repo.
 - [ ] Remove the placeholder `scaffold.toml` in the same commit that adds the first `Cargo.toml`.
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. Choose crates for the Wayland adapter · Candidates wayland-protocols (ext_idle_notify) and ashpd for the portal inhibit state; no ready crate for ScreenSaver inhibit
+- [ ] 21.12. RB-0: survey of idle crates and signals · Compositors without the protocol answer unavailable, never a guess
+- [ ] 21.12. RB-2: Wayland idle and presenting adapter · Over ext-idle-notify-v1 plus ScreenSaver or portal inhibit for presenting; implements the activity source interface and its conformance kit
+- [ ] 21.12. Remove the placeholder scaffold.toml
