@@ -1,0 +1,3 @@
+# The registry of our crates: the one index string, the same everywhere.
+[registries.freesynergy]
+index = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"

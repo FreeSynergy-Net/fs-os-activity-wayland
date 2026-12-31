@@ -4,7 +4,13 @@ An adapter that tells the rest module whether the person is active or idle on Li
 
 ## Status
 
-Nothing is built yet. This repo holds the idea and its open items (see CHECKLIST.md).
+The first code is the screen part of the Linux family (below). The idle and presence adapter is not built yet; its idea and the open items are in CHECKLIST.md.
+
+## Screen part (crate `fs-os-activity-wayland`)
+
+The screen part of the Linux family on Wayland (`fs_core_os::ScreenPart`): a whole screen through the desktop portal `org.freedesktop.portal.Screenshot` with `interactive = true`. The portal's own dialog is the person's consent (`ConsentKind::SystemDialog`). The picture file the portal names is opened below its expected folder with `openat2` (no link on the way), checked on the open file (regular, owned by this user, size capped), decoded to RGBA8 pixels, and never deleted.
+
+Own windows are not taken here: our engine renders them itself. The Linux node (`fs-os-linux`) composes this part through `Node::screen()`; this crate owns no node. Safe code only. Linux only (an empty crate elsewhere).
 
 ## Part of FreeSynergy
 
